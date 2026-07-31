@@ -108,5 +108,5 @@
   </div>
   
   <!-- Footer kecil -->
-  <p style="margin-top: 30px; font-size: 0.9em; color: #aaa;">&copy; 2025 ROKUSHI – Made with ❤️</p>
+  <p style="margin-top: 30px; font-size: 0.9em; color: #aaa;">&copy; 2025 ROKUSHI – Made with </p>
 </div>
