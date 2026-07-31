@@ -89,7 +89,7 @@
       <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/kofi.svg?color=white" 
            alt="Saweria" 
            style="width: 34px; height: 34px; background-color: #FFA500; border-radius: 50%; padding: 8px; box-shadow: 0 2px 8px rgba(255,165,0,0.3);" />
-    </a><br>
+    </a>
     <a href="https://discord.gg/rokushi" target="_blank" style="text-decoration: none;">
       <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/discord.svg?color=white" 
            alt="Discord" 
